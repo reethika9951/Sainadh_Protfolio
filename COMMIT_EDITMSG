@@ -1,0 +1,10 @@
+Add theme toggle and animated background to website
+
+Implement a theme context provider, a Navbar toggle button, update CSS for dark/light modes, and add a global animated background component to all pages.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 01c3eca6-c709-44ce-8366-01a9b02101ee
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: e9875e39-893f-4352-8abb-b6757b95d939
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/24f6ae84-6b8b-4aac-857d-970ddd69c278/01c3eca6-c709-44ce-8366-01a9b02101ee/jhwMIro
+Replit-Helium-Checkpoint-Created: true
